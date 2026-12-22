@@ -1,0 +1,121 @@
+﻿derivacion_id,especialidad,urgencia,explicacion,confianza,revision_humana
+DER-001,Cardiología,Regular,Evidencia: Sin dolor de pecho ni falta de aire. Confianza insuficiente para una clasificación automática.,0.255,True
+DER-002,Otra,Regular,Evidencia: Evaluación de rinitis alérgica estacional. Confianza insuficiente para una clasificación automática.,0.256,True
+DER-003,Salud mental,Preferente,Evidencia: Estrés laboral leve. Confianza insuficiente para una clasificación automática.,0.248,True
+DER-004,Traumatología,Regular,"Evidencia: Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad. Confianza insuficiente para una clasificación automática.",0.26,True
+DER-005,Otra,Preferente,Evidencia: Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición. Confianza insuficiente para una clasificación automática.,0.293,True
+DER-006,Gastroenterología,Urgente,Evidencia: Vómitos con sangre y dolor abdominal intenso desde anoche. Se detectó una combinación de señales de alarma.,0.31,True
+DER-007,Gastroenterología,Preferente,Evidencia: Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas. Confianza insuficiente para una clasificación automática.,0.238,True
+DER-008,Cardiología,Regular,"Evidencia: Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones. Confianza insuficiente para una clasificación automática.",0.264,True
+DER-009,Dermatología,Regular,"Evidencia: Verrugas en las manos, sin dolor ni sangrado. Confianza insuficiente para una clasificación automática.",0.224,True
+DER-010,Salud mental,Urgente,Evidencia: Refiere ideas de quitarse la vida con un plan definido para esta semana. Se detectó una combinación de señales de alarma.,0.29,True
+DER-011,Cardiología,Regular,Evidencia: Sin dolor de pecho ni falta de aire. Confianza insuficiente para una clasificación automática.,0.211,True
+DER-012,Salud mental,Regular,"Evidencia: Control de depresión estable con tratamiento, sin cambios recientes. Confianza insuficiente para una clasificación automática.",0.196,True
+DER-013,Cardiología,Regular,"Evidencia: Solicita certificado de aptitud para actividad física, sin síntomas. Confianza insuficiente para una clasificación automática.",0.251,True
+DER-014,Dermatología,Regular,"Evidencia: Verrugas en las manos, sin dolor ni sangrado. Confianza insuficiente para una clasificación automática.",0.302,True
+DER-015,Traumatología,Urgente,"Evidencia: Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible. Se detectó una combinación de señales de alarma.",0.22,True
+DER-016,Gastroenterología,Preferente,"Evidencia: Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología. Confianza insuficiente para una clasificación automática.",0.205,True
+DER-017,Gastroenterología,Regular,"Evidencia: Control de depresión estable con tratamiento, sin cambios recientes. Confianza insuficiente para una clasificación automática.",0.229,True
+DER-018,Otra,Regular,Evidencia: Evaluación de rinitis alérgica estacional. Confianza insuficiente para una clasificación automática.,0.309,True
+DER-019,Dermatología,Regular,"Evidencia: Control de dermatitis atópica estable con crema, sin brotes recientes. Confianza insuficiente para una clasificación automática.",0.269,True
+DER-020,Otra,Preferente,Evidencia: Bocio que creció en los últimos meses con dificultad leve para tragar. Confianza insuficiente para una clasificación automática.,0.267,True
+DER-021,Salud mental,Regular,"Evidencia: Control de depresión estable con tratamiento, sin cambios recientes. Confianza insuficiente para una clasificación automática.",0.299,True
+DER-022,Traumatología,Regular,Evidencia: Acné leve. Confianza insuficiente para una clasificación automática.,0.192,True
+DER-023,Dermatología,Urgente,Evidencia: Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día. Se detectó una combinación de señales de alarma.,0.267,True
+DER-024,Traumatología,Preferente,Evidencia: Dolor de rodilla derecha con bloqueo al caminar desde hace un mes tras una torsión. Confianza insuficiente para una clasificación automática.,0.302,True
+DER-025,Gastroenterología,Preferente,"Evidencia: Control de colon irritable estable, sin sangrado. Confianza insuficiente para una clasificación automática.",0.301,True
+DER-026,Cardiología,Urgente,Evidencia: Desmayo súbito esta mañana con palpitaciones intensas. Se detectó una combinación de señales de alarma.,0.214,True
+DER-027,Gastroenterología,Urgente,Evidencia: Deposiciones negras y mareos desde hace dos días. Se detectó una combinación de señales de alarma.,0.247,True
+DER-028,Salud mental,Regular,Evidencia: Estrés laboral leve. Confianza insuficiente para una clasificación automática.,0.34,True
+DER-029,Gastroenterología,Preferente,"Evidencia: Control de colon irritable estable, sin sangrado. Confianza insuficiente para una clasificación automática.",0.304,True
+DER-030,Salud mental,Preferente,"Evidencia: Ánimo bajo y poco sueño desde hace tres meses, sin ideas de hacerse daño, con dificultad para trabajar. Confianza insuficiente para una clasificación automática.",0.242,True
+DER-031,Gastroenterología,Preferente,Evidencia: Crisis de angustia cada semana con temor a salir de casa. Confianza insuficiente para una clasificación automática.,0.211,True
+DER-032,Salud mental,Regular,Evidencia: Estrés laboral leve. Confianza insuficiente para una clasificación automática.,0.278,True
+DER-033,Dermatología,Regular,"Evidencia: Control de dermatitis atópica estable con crema, sin brotes recientes. Confianza insuficiente para una clasificación automática.",0.29,True
+DER-034,Traumatología,Urgente,Evidencia: Vómitos con sangre y dolor abdominal intenso desde anoche. Se detectó una combinación de señales de alarma.,0.207,True
+DER-035,Gastroenterología,Urgente,"Evidencia: Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible. Se detectó una combinación de señales de alarma.",0.203,True
+DER-036,Otra,Preferente,Evidencia: Bocio que creció en los últimos meses con dificultad leve para tragar. Confianza insuficiente para una clasificación automática.,0.287,True
+DER-037,Traumatología,Preferente,Evidencia: Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión. Confianza insuficiente para una clasificación automática.,0.281,True
+DER-038,Otra,Preferente,Evidencia: Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición. Confianza insuficiente para una clasificación automática.,0.288,True
+DER-039,Gastroenterología,Urgente,Evidencia: Deposiciones negras y mareos desde hace tres días. Se detectó una combinación de señales de alarma.,0.229,True
+DER-040,Cardiología,Urgente,"Evidencia: Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas. Se detectó una combinación de señales de alarma.",0.271,True
+DER-041,Traumatología,Regular,"Evidencia: Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad. Confianza insuficiente para una clasificación automática.",0.242,True
+DER-042,Dermatología,Preferente,Evidencia: Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo. Confianza insuficiente para una clasificación automática.,0.335,True
+DER-043,Cardiología,Urgente,Evidencia: Desmayo súbito esta mañana con palpitaciones intensas. Se detectó una combinación de señales de alarma.,0.233,True
+DER-044,Gastroenterología,Regular,"Evidencia: Solicita colonoscopía de tamizaje a los 50 años, sin síntomas. Confianza insuficiente para una clasificación automática.",0.286,True
+DER-045,Otra,Regular,Evidencia: Consulta por miopía y control de la vista. Confianza insuficiente para una clasificación automática.,0.225,True
+DER-046,Cardiología,Preferente,"Evidencia: Soplo cardíaco nuevo en el control, sin síntomas. Confianza insuficiente para una clasificación automática.",0.264,True
+DER-047,Dermatología,Regular,Evidencia: Acné leve. Confianza insuficiente para una clasificación automática.,0.277,True
+DER-048,Dermatología,Preferente,"Evidencia: Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos. Confianza insuficiente para una clasificación automática.",0.213,True
+DER-049,Traumatología,Preferente,"Evidencia: Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza. Confianza insuficiente para una clasificación automática.",0.223,True
+DER-050,Salud mental,Urgente,Evidencia: Refiere ideas de quitarse la vida con un plan definido para esta semana. Se detectó una combinación de señales de alarma.,0.365,True
+DER-051,Gastroenterología,Urgente,"Evidencia: Dolor abdominal recurrente y baja de peso de 4 kg en tres meses, sin sangrado. El modelo identificó una posible urgencia.",0.194,True
+DER-052,Otra,Regular,"Evidencia: Control anual de colesterol elevado, sin síntomas. Confianza insuficiente para una clasificación automática.",0.276,True
+DER-053,Otra,Preferente,Evidencia: Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas. Confianza insuficiente para una clasificación automática.,0.201,True
+DER-054,Gastroenterología,Preferente,"Evidencia: Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado. Confianza insuficiente para una clasificación automática.",0.232,True
+DER-055,Traumatología,Preferente,"Evidencia: Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza. Confianza insuficiente para una clasificación automática.",0.238,True
+DER-056,Otra,Preferente,Evidencia: Bocio que creció en los últimos meses con dificultad leve para tragar. Confianza insuficiente para una clasificación automática.,0.238,True
+DER-057,Cardiología,Regular,Evidencia: Sin dolor de pecho ni falta de aire. Confianza insuficiente para una clasificación automática.,0.277,True
+DER-058,Gastroenterología,Regular,"Evidencia: Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso. Confianza insuficiente para una clasificación automática.",0.316,True
+DER-059,Cardiología,Regular,"Evidencia: Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones. Confianza insuficiente para una clasificación automática.",0.288,True
+DER-060,Dermatología,Urgente,Evidencia: Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día. Se detectó una combinación de señales de alarma.,0.269,True
+DER-061,Dermatología,Preferente,"Evidencia: Lunar que cambió de color y de bordes en los últimos meses, sin sangrado. Confianza insuficiente para una clasificación automática.",0.237,True
+DER-062,Dermatología,Regular,"Evidencia: Molestia leve de codo por trabajo con computador, mejora con reposo. Confianza insuficiente para una clasificación automática.",0.213,True
+DER-063,Cardiología,Regular,"Evidencia: Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones. Confianza insuficiente para una clasificación automática.",0.214,True
+DER-064,Cardiología,Regular,"Evidencia: Solicita certificado de aptitud para actividad física, sin síntomas. Confianza insuficiente para una clasificación automática.",0.264,True
+DER-065,Traumatología,Preferente,"Evidencia: Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología. Confianza insuficiente para una clasificación automática.",0.267,True
+DER-066,Salud mental,Preferente,Evidencia: Crisis de angustia cada semana con temor a salir de casa. Confianza insuficiente para una clasificación automática.,0.215,True
+DER-067,Traumatología,Regular,"Evidencia: Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora. Confianza insuficiente para una clasificación automática.",0.225,True
+DER-068,Gastroenterología,Urgente,Evidencia: Deposiciones negras y mareos desde hace tres días. Se detectó una combinación de señales de alarma.,0.214,True
+DER-069,Gastroenterología,Urgente,"Evidencia: Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible. Se detectó una combinación de señales de alarma.",0.214,True
+DER-070,Cardiología,Urgente,"Evidencia: Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas. Se detectó una combinación de señales de alarma.",0.206,True
+DER-071,Salud mental,Urgente,"Evidencia: Ánimo bajo y poco sueño desde hace tres meses, sin ideas de hacerse daño, con dificultad para trabajar. El modelo identificó una posible urgencia.",0.261,True
+DER-072,Salud mental,Regular,"Evidencia: Control de dermatitis atópica estable con crema, sin brotes recientes. Confianza insuficiente para una clasificación automática.",0.211,True
+DER-073,Gastroenterología,Regular,Evidencia: Evaluación de rinitis alérgica estacional. Confianza insuficiente para una clasificación automática.,0.219,True
+DER-074,Traumatología,Regular,"Evidencia: Dolor de talón al caminar desde hace meses, sin otros síntomas. Confianza insuficiente para una clasificación automática.",0.265,True
+DER-075,Traumatología,Regular,"Evidencia: Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora. Confianza insuficiente para una clasificación automática.",0.234,True
+DER-076,Traumatología,Preferente,Evidencia: Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión. Confianza insuficiente para una clasificación automática.,0.238,True
+DER-077,Cardiología,Urgente,"Evidencia: Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas. Se detectó una combinación de señales de alarma.",0.244,True
+DER-078,Cardiología,Preferente,"Evidencia: Soplo cardíaco nuevo en el control, sin síntomas. Confianza insuficiente para una clasificación automática.",0.224,True
+DER-079,Otra,Preferente,Evidencia: Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición. Confianza insuficiente para una clasificación automática.,0.263,True
+DER-080,Gastroenterología,Regular,"Evidencia: Solicita colonoscopía de tamizaje a los 50 años, sin síntomas. Confianza insuficiente para una clasificación automática.",0.227,True
+DER-081,Traumatología,Regular,"Evidencia: Molestia leve de codo por trabajo con computador, mejora con reposo. Confianza insuficiente para una clasificación automática.",0.26,True
+DER-082,Cardiología,Urgente,Evidencia: Desmayo súbito esta mañana con palpitaciones intensas. Se detectó una combinación de señales de alarma.,0.294,True
+DER-083,Traumatología,Regular,"Evidencia: Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad. Confianza insuficiente para una clasificación automática.",0.202,True
+DER-084,Traumatología,Urgente,Evidencia: Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer. Se detectó una combinación de señales de alarma.,0.249,True
+DER-085,Salud mental,Preferente,Evidencia: Crisis de angustia cada semana con temor a salir de casa. Confianza insuficiente para una clasificación automática.,0.323,True
+DER-086,Gastroenterología,Urgente,Evidencia: Vómitos con sangre y dolor abdominal intenso desde anoche. Se detectó una combinación de señales de alarma.,0.226,True
+DER-087,Gastroenterología,Preferente,"Evidencia: Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado. Confianza insuficiente para una clasificación automática.",0.338,True
+DER-088,Dermatología,Preferente,Evidencia: Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo. Confianza insuficiente para una clasificación automática.,0.223,True
+DER-089,Traumatología,Urgente,Evidencia: Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer. Se detectó una combinación de señales de alarma.,0.269,True
+DER-090,Cardiología,Preferente,"Evidencia: Lunar que cambió de color y de bordes en los últimos meses, sin sangrado. Confianza insuficiente para una clasificación automática.",0.201,True
+DER-091,Otra,Preferente,"Evidencia: Soplo cardíaco nuevo en el control, sin síntomas. Confianza insuficiente para una clasificación automática.",0.217,True
+DER-092,Cardiología,Preferente,"Evidencia: Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles. Confianza insuficiente para una clasificación automática.",0.24,True
+DER-093,Traumatología,Preferente,"Evidencia: Dolor de talón al caminar desde hace meses, sin otros síntomas. Confianza insuficiente para una clasificación automática.",0.266,True
+DER-094,Dermatología,Regular,"Evidencia: Verrugas en las manos, sin dolor ni sangrado. Confianza insuficiente para una clasificación automática.",0.242,True
+DER-095,Salud mental,Urgente,Evidencia: Refiere ideas de quitarse la vida con un plan definido para esta semana. Se detectó una combinación de señales de alarma.,0.242,True
+DER-096,Traumatología,Preferente,"Evidencia: Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza. Confianza insuficiente para una clasificación automática.",0.267,True
+DER-097,Gastroenterología,Regular,"Evidencia: Molestia leve de codo por trabajo con computador, mejora con reposo. Confianza insuficiente para una clasificación automática.",0.193,True
+DER-098,Traumatología,Urgente,Evidencia: Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer. Se detectó una combinación de señales de alarma.,0.251,True
+DER-099,Gastroenterología,Regular,"Evidencia: Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso. Confianza insuficiente para una clasificación automática.",0.215,True
+DER-100,Cardiología,Preferente,"Evidencia: Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos. Confianza insuficiente para una clasificación automática.",0.252,True
+DER-101,Traumatología,Preferente,"Evidencia: Dolor de talón al caminar desde hace meses, sin otros síntomas. Confianza insuficiente para una clasificación automática.",0.226,True
+DER-102,Otra,Regular,"Evidencia: Control anual de colesterol elevado, sin síntomas. Confianza insuficiente para una clasificación automática.",0.25,True
+DER-103,Salud mental,Preferente,"Evidencia: Ánimo bajo y poco sueño desde hace dos meses, sin ideas de hacerse daño, con dificultad para trabajar. Confianza insuficiente para una clasificación automática.",0.27,True
+DER-104,Dermatología,Preferente,Evidencia: Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo. Confianza insuficiente para una clasificación automática.,0.225,True
+DER-105,Cardiología,Urgente,"Evidencia: Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles. El modelo identificó una posible urgencia.",0.228,True
+DER-106,Cardiología,Regular,"Evidencia: Solicita certificado de aptitud para actividad física, sin síntomas. Confianza insuficiente para una clasificación automática.",0.232,True
+DER-107,Traumatología,Preferente,"Evidencia: Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología. Confianza insuficiente para una clasificación automática.",0.227,True
+DER-108,Dermatología,Regular,Evidencia: Acné leve. Confianza insuficiente para una clasificación automática.,0.23,True
+DER-109,Dermatología,Preferente,"Evidencia: Lunar que cambió de color y de bordes en los últimos meses, sin sangrado. Confianza insuficiente para una clasificación automática.",0.315,True
+DER-110,Gastroenterología,Regular,Evidencia: Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas. Confianza insuficiente para una clasificación automática.,0.226,True
+DER-111,Otra,Regular,Evidencia: Consulta por miopía y control de la vista. Confianza insuficiente para una clasificación automática.,0.191,True
+DER-112,Otra,Regular,"Evidencia: Control anual de colesterol elevado, sin síntomas. Confianza insuficiente para una clasificación automática.",0.23,True
+DER-113,Gastroenterología,Preferente,"Evidencia: Solicita colonoscopía de tamizaje a los 50 años, sin síntomas. Confianza insuficiente para una clasificación automática.",0.304,True
+DER-114,Otra,Regular,Evidencia: Consulta por miopía y control de la vista. Confianza insuficiente para una clasificación automática.,0.282,True
+DER-115,Cardiología,Preferente,"Evidencia: Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos. Confianza insuficiente para una clasificación automática.",0.216,True
+DER-116,Gastroenterología,Regular,"Evidencia: Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso. Confianza insuficiente para una clasificación automática.",0.22,True
+DER-117,Gastroenterología,Regular,"Evidencia: Control de colon irritable estable, sin sangrado. Confianza insuficiente para una clasificación automática.",0.24,True
+DER-118,Dermatología,Urgente,Evidencia: Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día. Se detectó una combinación de señales de alarma.,0.276,True
+DER-119,Traumatología,Regular,"Evidencia: Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora. Confianza insuficiente para una clasificación automática.",0.258,True
+DER-120,Cardiología,Preferente,"Evidencia: Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles. Confianza insuficiente para una clasificación automática.",0.227,True
